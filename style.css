@@ -1,0 +1,82 @@
+body {
+    background-color: #cee0f9;
+}
+
+.navbar {
+    padding: 15px 0;
+
+}
+
+.navbar-brand {
+    font-size: 25px;
+    letter-spacing: 0.5px;
+}
+
+
+.search-section {
+    margin-top: 40px;
+}
+
+
+#drink-container .card:hover {
+    transform: translateY(-3px);
+
+}
+
+#drink-container .card-img-top {
+    height: 250px;
+    object-fit: cover;
+}
+
+#drink-container .card-body {
+    padding: 18px;
+}
+
+
+#drink-container .card-title {
+    font-size: 17px;
+    font-weight: 600;
+}
+
+
+#drink-container .card-text {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+#drink-container .card button {
+    font-size: 13px;
+    padding: 8px 12px;
+}
+
+
+.main-section table {
+    font-size: 13px;
+}
+
+.main-section table img {
+    width: 45px;
+    height: 45px;
+    object-fit: cover;
+    border-radius: 100%;
+}
+
+.modal-header {
+    background-color: #5b7895;
+    color: white;
+}
+
+
+@media (max-width:576px) {
+    .search-section {
+        margin-top: 25px;
+    }
+
+    #drink-container .card-img-top {
+        height: 220px;
+    }
+
+    .main-section {
+        margin-bottom: 30px;
+    }
+}
