@@ -3,7 +3,7 @@
 Drink Finder is a simple and interactive web application built using **HTML, CSS, JavaScript, and Bootstrap 5.3.9**. It uses TheCocktailDB API to search for drinks, view drink details, and add selected drinks to a group.
 
 ## 🌐 Live Website
-[Visit Drink Finder](YOUR_LIVE_LINK_HERE)
+[Visit Drink Finder](https://mehadi977.github.io/Drink-Finder-SDP-Assignment-02/)
 
 ## 📌 API Used
 [TheCocktailDB API](https://www.thecocktaildb.com/api.php)
